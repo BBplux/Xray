@@ -1,6 +1,6 @@
 #!/bin/bash
 
-author=233boy
+author=BBplux
 # github=https://github.com/233boy/xray
 
 # bash fonts colors
